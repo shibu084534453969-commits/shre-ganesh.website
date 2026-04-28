@@ -1,0 +1,14 @@
+"style.css"
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f2f2f2;
+}
+
+li {
+  background: white;
+  margin: 10px auto;
+  padding: 10px;
+  width: 250px;
+  border-radius: 10px;
+}
